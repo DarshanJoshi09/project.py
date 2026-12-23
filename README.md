@@ -26,9 +26,7 @@ A menu-driven Python command-line application built using `pandas` and `matplotl
 
 Make sure Python is installed, then install the required libraries:
 
-```bash
-pip install pandas matplotlib
-```
+
 
 ---
 
@@ -37,29 +35,23 @@ pip install pandas matplotlib
 1. Place your CSV dataset (e.g., `data/sales_data.csv`) inside the project folder.
 2. Run the Python script in your terminal:
 
-```bash
-python main.py
-```
 
----
 
 ## Program Output Screenshots
 
 *(Replace the image filenames below with the actual screenshot filenames in your folder)*
 
 ### 1. Main Menu, Load Dataset & Explore Data
-![Main Menu and Explore Data](screenshot_1.png)
+
 
 ### 2. Data Exploration Output & Missing Data Check
-![Explore Output and Handle Missing Data](screenshot_2.png)
+
 
 ### 3. Scatter Plot Visualization & Save Plot
-![Scatter Plot and Save Visualization](screenshot_3.png)
+
 
 ### 4. Program Exit
-![Program Exit](screenshot_4.png)
 
----
 
 ## AI Usage Disclosure
 
